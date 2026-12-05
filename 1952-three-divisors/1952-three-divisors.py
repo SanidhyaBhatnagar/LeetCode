@@ -1,14 +1,12 @@
+import math
+
 class Solution:
     def isThree(self, n: int) -> bool:
-        div = 0
-        if( n >= 0):
-            for i in range (1,n+1):
-                if (n%i == 0):
-                    div = div + 1
-            
-            if (div == 3):
-                return True
-            else:
+        root = math.isqrt(n)
+        if root * root != n or n < 4:
+            return False
+        
+        for i in range(2, math.isqrt(root) + 1):
+            if root % i == 0:
                 return False
-        else:
-            return False        
+        return True
