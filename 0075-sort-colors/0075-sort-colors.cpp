@@ -18,9 +18,6 @@ public:
                 high --;
             }
         }
-        for(int val:nums){
-            cout<<val<<" ";
-        }
 
     }
 };
